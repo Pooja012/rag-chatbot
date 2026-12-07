@@ -46,11 +46,11 @@ streamlit run app.py
 
 ## Tech stack
 
-Python, Streamlit, ChromaDB, sentence-transformers, an OpenAI-compatible LLM API (<<Groq / OpenAI / whichever you use>>).
+Python, Streamlit, ChromaDB, sentence-transformers, an OpenAI-compatible LLM API (Groq).
 
 ## What I learned
 
-<<2-3 sentences in your own words>>
+I learned how easily small naming mismatches — a typo in a config variable, a wrong variable in a print statement — can break a pipeline in ways that are confusing to debug from the traceback alone. I also learned the importance of keeping real API keys out of version control: GitHub's push protection caught a Groq key I'd accidentally left in .env.example.txt, which taught me to always use placeholder values in example files.
 
 ## The parts you need to edit
 
