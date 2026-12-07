@@ -14,7 +14,7 @@ A chatbot that answers questions only from your documents. It cites its sources 
 ## Setup
 
 ```bash
-git clone https://github.com/<<Pooja012>>/rag-chatbot.git
+git clone https://github.com/Pooja012/rag-chatbot.git
 cd rag-chatbot
 python -m venv venv
 venv\Scripts\activate
@@ -54,7 +54,7 @@ Python, Streamlit, ChromaDB, sentence-transformers, an OpenAI-compatible LLM API
 
 ## The parts you need to edit
 
-1. `<<Pooja012>>`: your GitHub username. It appears in the clone URL. Replace the whole placeholder, including the `<<` and `>>`.
+1. `Pooja012`: your GitHub username. It appears in the clone URL. Replace the whole placeholder, including the `<<` and `>>`.
 2. **Screenshot lines**: these only work if `screenshot.png` and `screenshot-refusal.png` are in the project root with exactly those names. If you skipped the screenshots, delete those two lines. A broken image looks worse than none.
 3. **File names**: check that `rag.py`, `ingest.py` and `app.py` match your real file names. Change the README if yours differ.
 4. **LLM provider**: name the one you actually use in the Tech stack line.
