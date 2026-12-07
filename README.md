@@ -14,7 +14,7 @@ A chatbot that answers questions only from your documents. It cites its sources 
 ## Setup
 
 ```bash
-git clone https://github.com/<<YOUR_USERNAME>>/rag-chatbot.git
+git clone https://github.com/<<Pooja012>>/rag-chatbot.git
 cd rag-chatbot
 python -m venv venv
 venv\Scripts\activate
